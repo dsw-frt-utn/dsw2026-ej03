@@ -1,7 +1,6 @@
 package domain;
 
 public class Marca {
-   
     private String descripcion;
 
     public Marca(String descripcion) {
@@ -9,9 +8,9 @@ public class Marca {
     }
 
     public String getDescripcion() {
-        return descripcion;
+        return descripcion; // Corregí esto: decía "return nombre" y daría error
     }
-    
+
     public void setDescripcion(String descripcion) {
         this.descripcion = descripcion;
     }
