@@ -20,8 +20,10 @@ public class VehiculoCombustible extends Vehiculo {
     }
 
     @Override
-    public double calcularConsumo(double kilometros) {
-        double total = kilometrosPorLitro - litrosExtra;
-        return total;
-    }
+public double calcularConsumo(double kilometros) {
+    // Los km se dividen por el rendimiento y se suman los litros extra
+    double total = (kilometros / kilometrosPorLitro) + litrosExtra;
+    return total;
 }
+    }
+

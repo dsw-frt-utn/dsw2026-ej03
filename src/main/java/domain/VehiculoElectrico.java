@@ -9,13 +9,14 @@ public class VehiculoElectrico extends Vehiculo {
         this.kwhBase = kwhBase;
     }
 
-    public double calcularConsumo() {
-        double total = kwhBase;
-
-        if (capacidadCarga >= 1200) {
-            total = total + 0.15;
-        }
-
-        return total;
+    @Override
+public double calcularConsumo(double kilometros) {
+    double total = kilometros * kwhBase;
+    
+    if (capacidadCarga >= 1200) {
+        total = total * 1.15; // Aplica el 15% de recargo
     }
+    
+    return total;
+}
 }
